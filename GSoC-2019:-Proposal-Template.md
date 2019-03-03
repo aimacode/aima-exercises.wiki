@@ -58,4 +58,4 @@ I believe solution-manual is not going to be public on GitHub, so we need to fig
 this process without manual intervention (and save you from sending the complete solution key individually).
   - Above all, we need to do performance load measurements to make sure AIMA Exercises will hold up under load.
 
-**Required Skills**: User-interface design in HTML, CSS, Javascript; and 
+**Required Skills**: User-interface design in HTML, CSS, Javascript; 

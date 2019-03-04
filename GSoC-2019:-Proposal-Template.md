@@ -21,9 +21,11 @@
 - List all the [onboarding tasks](https://github.com/aimacode/aima-exercises/wiki/GSoC-2019:-On-boarding-Tasks) that you have completed. 
 
 ## Project Details
-A detailed description of your proposed work.
-- Use flowcharts/diagrams for clarity.
-- Mention your deliverables for phase-1, phase-2 and final evaluations.
+- A brief overview of Student-Instructor workflow for AIMA Exercises
+  - Mention various use-cases on how a student/instructor will interact with the platform: what they'll do
+- A detailed description of your proposed work.
+  - Use flowcharts/diagrams for clarity.
+  - Mention your deliverables for phase-1, phase-2 and final evaluations.
 
 ## Tentative Timeline
 - Mention what you hope to achieve in the community bonding period.

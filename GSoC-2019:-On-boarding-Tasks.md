@@ -1,11 +1,5 @@
-This project aims to serve the exercises for the Fouth edition of the book [Artificial Intelligence: A Modern Approach](). 
+This project aims to serve the exercises for the Fourth edition of the book [Artificial Intelligence: A Modern Approach](). 
 The book itself will not contain the exercises and will refer to the hosted version available online as [AIMA Exercises](https://aimacode.github.io/aima-exercises/).
-
-While working on this project, remember that we are building a platform that'll host the AIMA Exercises with the following things in mind:
-- Each exercise is individually addressable through a unique identifier.
-- New exercises and answers can be added.
-- The web platform supports major formats to view and download exercises (Markdown, Jupyter Notebook, TeX)
-
 
 ## On-Boarding Tasks 
 1. **Clone and run the project locally.**
@@ -49,3 +43,7 @@ List all the onboarding tasks that you complete in your GSoC application.
 We will evaluate your application based on the quality as well as the number of tasks completed, 
 how you present your prior experience, how you present the proposed work and structure the timeline for summer.
 
+While working on this project, remember that we are building a platform that'll host the AIMA Exercises with the following things in mind:
+- Each exercise is individually addressable through a unique identifier.
+- New exercises and answers can be added.
+- The web platform supports major formats to view and download exercises (Markdown, Jupyter Notebook, TeX)

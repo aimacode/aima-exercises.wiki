@@ -36,7 +36,7 @@ The book itself will not contain the exercises and will refer to the hosted vers
    ```
     git checkout -b ui
    ```
-  - Make a visible change in the interface and share your screenshot as a comment on issue #...
+  - Make a visible change in the interface and share your screenshot as a comment on [issue #36](https://github.com/aimacode/aima-exercises/issues/36).
   - **DO NOT** send pull-requests for any of the changes that you make under this task. The only purpose of this task is to get yourself familiar with the workflow.
 
 List all the onboarding tasks that you complete in your GSoC application. 

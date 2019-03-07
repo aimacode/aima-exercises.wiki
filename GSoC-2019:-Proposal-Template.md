@@ -47,6 +47,19 @@
 
     Refine the mechanism for showing answers and hints in both chapter-mode (the page that lists all exercises in the chapter) and exercise-mode (the page that shows only a single exercise).
 
+  - **Fix references**
+    Though some of the references are resolved, there are still many references that need to be linked properly 
+    | Reference Type | Description | Desired behaviour on click/hover |
+    | ------------- | ------------- | ------------- |
+    | Page reference | Refers a page from textbook | Jump to page |
+    | Chapter reference | Refers a chapter from textbook | Jump to chapter |
+    | Section reference | Refers a section from textbook | Jump to reference |
+    | External figure reference | Refers an image outside exercise (in a chapter) | Show image in a modal |
+    | Internal figure reference | Refers an image embedded within exercises | Jump to image |
+    | Equation reference | Refers an equation | Show equation in tooltip |
+    | Exercise reference | Refers and exercise | Show exercise preview |
+    | Citations | Cites a paper | Show reference in a tooltip |
+
   - **Allow users to bookmark certain questions**
 
     Users should be able to select their favorite questions and access them later. 

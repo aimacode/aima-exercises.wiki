@@ -42,7 +42,8 @@
 - [GSoC official Timeline](https://developers.google.com/open-source/gsoc/timeline)
 - [How to write a good GSoC proposal](https://www.quora.com/How-to-write-a-good-GSoC-proposal)
 - Sample GSoC Proposals ([Sample 1](https://google.github.io/gsocguides/student/proposal-example-1.html), [Sample 2](https://google.github.io/gsocguides/student/proposal-example-2.html))
-- Checkout the potential tasks that we look to work on for the summer.
+- <h3>Checkout the potential tasks that we look to work on for the summer.</h3>
+
   - **Interface**
 
     Refine the mechanism for showing answers and hints in both chapter-mode (the page that lists all exercises in the chapter) and exercise-mode (the page that shows only a single exercise).

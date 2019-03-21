@@ -68,7 +68,7 @@ Since these bookmarks are meant to be used for user's own reference, we can stor
 Students should be able to view their saved questions later in a side-panel.
 
   - **Instructor tool to select certain exercises**
-    - It will be helpful for instructors to select certain exercises from the website and export them in raw text/Markdown/TeX/PDF format. 
+    - It will be helpful for instructors to select certain exercises from the website and export them in raw text/Markdown/Jupyter Notebook/TeX/PDF format. 
     - Once instructors have selected their questions, they can request the answers only for those questions. 
 I believe solution-manual is not going to be public on GitHub, so we need to figure out a way to automate 
 this process without manual intervention (and save you from sending the complete solution key individually).

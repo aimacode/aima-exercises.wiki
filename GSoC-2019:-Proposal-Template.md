@@ -49,7 +49,8 @@
     Refine the mechanism for showing answers and hints in both chapter-mode (the page that lists all exercises in the chapter) and exercise-mode (the page that shows only a single exercise).
 
   - **Fix references**
-    Though some of the references are resolved, there are still many references that need to be linked properly 
+    Though some of the references are resolved, there are still many references that need to be linked properly
+ 
     | Reference Type | Description | Desired behaviour on click/hover |
     | ------------- | ------------- | ------------- |
     | Page reference | Refers a page from textbook | Jump to page |
